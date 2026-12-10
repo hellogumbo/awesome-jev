@@ -21877,6 +21877,16 @@
       "added": "2026-12-10",
       "created": "2026-12-09",
       "pushed": "2026-12-09"
+    },
+    {
+      "name": "Jev Guide (jevguide.top)",
+      "repo": null,
+      "site": "https://jevguide.top/en/",
+      "description": "Independent bilingual tutorials for Jev: API-key setup, official-vs-OpenRouter channel choice, and runnable cases.",
+      "category": "articles",
+      "language": null,
+      "stars": 0,
+      "added": "2026-12-11"
     }
   ]
 }
