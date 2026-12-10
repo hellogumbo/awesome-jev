@@ -21877,6 +21877,16 @@
       "added": "2026-12-10",
       "created": "2026-12-09",
       "pushed": "2026-12-09"
+    },
+    {
+      "name": "DecisionGator",
+      "repo": "CarlFreeAiEngineer/DecisionGator",
+      "site": "https://DecisionGator.com/",
+      "description": "Jev-like yes/no and pick-one decisions as an offline native library (.so, .dll, .dylib, WebAssembly) you call from Python, Java, JavaScript, C#, C, Rust or Go; returns a probability, no server, no network.",
+      "category": "research",
+      "language": "Python",
+      "stars": 0,
+      "added": "2026-12-10"
     }
   ]
 }
