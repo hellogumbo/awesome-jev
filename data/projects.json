@@ -22012,6 +22012,16 @@
       "added": "2026-12-15",
       "created": "2026-09-27",
       "pushed": "2026-12-14"
+    },
+    {
+      "name": "decision-cascade",
+      "repo": "slavabars/decision-cascade",
+      "site": "https://slavabars.github.io/decision-cascade/",
+      "description": "Local System One-compatible decision runtime: typed Noul/Choice/Score probabilities, a cheap-to-strong cascade, temperature calibration and conformal certificates; serves /v1/systemone and ships an MCP server.",
+      "category": "research",
+      "language": "Python",
+      "stars": 0,
+      "added": "2026-12-15"
     }
   ]
 }
