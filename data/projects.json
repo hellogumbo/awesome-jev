@@ -22289,6 +22289,18 @@
       "added": "2026-12-22",
       "created": "2026-09-21",
       "pushed": "2026-12-22"
+    },
+    {
+      "name": "jev-agent",
+      "repo": "RaulLazaro/jev-agent",
+      "site": null,
+      "description": "Optional Jev tool for Claude Code, OpenCode, Orca, Codex and MCP hosts: one MCP tool/CLI batches Noul, Choice and Score questions over a caller-supplied state with OpenCode Go subscription or pay-as-you-go providers, a local spend ledger and bundled official and community skills.",
+      "category": "agents",
+      "language": "JavaScript",
+      "stars": 0,
+      "added": "2026-12-23",
+      "created": "2026-12-23",
+      "pushed": "2026-12-23"
     }
   ]
 }
