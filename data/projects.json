@@ -22313,6 +22313,16 @@
       "added": "2026-12-23",
       "created": "2026-12-22",
       "pushed": "2026-12-23"
+    },
+    {
+      "name": "ippon",
+      "repo": "sqwishai/ippon",
+      "site": null,
+      "description": "Run open decision models on an Apple silicon Mac behind the same /v1/systemone request format as Jev.",
+      "category": "research",
+      "language": "Python",
+      "stars": 0,
+      "added": "2026-12-23"
     }
   ]
 }
