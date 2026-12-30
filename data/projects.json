@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "official",
@@ -65,10 +65,10 @@
       "description": "Vercel's open agent framework, which ships Jev as the default evaluation model in its experimental evaluate path.",
       "category": "integrations",
       "language": "TypeScript",
-      "stars": 6338,
+      "stars": 6350,
       "added": "2026-09-17",
       "created": "2026-06-16",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "Jev Ultrafast",
@@ -77,7 +77,7 @@
       "description": "Browser Use's ultrafast agent: Jev picks the operation and DOM element in one request; a small LLM only writes text when typing is needed.",
       "category": "browser",
       "language": "Python",
-      "stars": 25154,
+      "stars": 25156,
       "added": "2026-09-17",
       "created": "2026-09-16",
       "post": "https://x.com/gregpr07/status/2100411066966749359",
@@ -90,7 +90,7 @@
       "description": "Vercel Labs terminal CLI that can run Jev as the evaluation model for its evaluate command.",
       "category": "integrations",
       "language": "TypeScript",
-      "stars": 966,
+      "stars": 965,
       "added": "2026-09-17",
       "created": "2025-07-28",
       "pushed": "2026-12-10"
@@ -102,7 +102,7 @@
       "description": "Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe.",
       "category": "research",
       "language": "Python",
-      "stars": 5056,
+      "stars": 5057,
       "added": "2026-09-17",
       "created": "2026-09-16",
       "post": "https://x.com/hhkkmon/status/2100443314957038010",
@@ -153,7 +153,7 @@
       "description": "Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS.",
       "category": "browser",
       "language": "Python",
-      "stars": 1343,
+      "stars": 1344,
       "added": "2026-09-17",
       "created": "2026-09-16",
       "post": "https://x.com/awlevin/status/2100262612428894676",
@@ -216,7 +216,7 @@
       "description": "Official agent skill for Claude Code, Codex, and compatible agents: primitives, patterns, and how to structure evaluations.",
       "category": "official",
       "language": null,
-      "stars": 2956,
+      "stars": 2958,
       "added": "2026-09-17",
       "created": "2026-08-24",
       "pushed": "2026-10-23"
@@ -240,7 +240,7 @@
       "description": "Route to the cheapest model in claude code for your task using jev-router",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 688,
+      "stars": 689,
       "added": "2026-09-17",
       "created": "2026-09-16",
       "pushed": "2026-09-19"
@@ -276,7 +276,7 @@
       "description": "Official sync and async Python client. pip install typesafe-sdk.",
       "category": "official",
       "language": "Python",
-      "stars": 321,
+      "stars": 320,
       "added": "2026-09-17",
       "created": "2026-09-04",
       "pushed": "2026-11-25"
@@ -313,7 +313,7 @@
       "description": "Proof of concept MCP for Typesafe's new Jev AI model",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 610,
+      "stars": 612,
       "added": "2026-09-17",
       "created": "2026-09-17",
       "post": "https://x.com/0xLogicrw/status/2100478725393686556",
@@ -329,7 +329,7 @@
       "stars": 210,
       "added": "2026-09-17",
       "created": "2026-09-16",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "advocaat",
@@ -388,10 +388,10 @@
       "description": "Standalone Android agent for Mobilerun where Jev makes every decision, with a live React studio and an Uber demo.",
       "category": "browser",
       "language": "Python",
-      "stars": 493,
+      "stars": 494,
       "added": "2026-09-17",
       "created": "2026-09-17",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "typesafe-mcp",
@@ -611,7 +611,7 @@
       "stars": 136,
       "added": "2026-09-17",
       "created": "2026-09-17",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "mario-jev",
@@ -693,7 +693,7 @@
       "description": "One-pass typed decisions with calibrated probabilities (System One style model), fine-tuned from Qwen3.5-2B",
       "category": "research",
       "language": "Python",
-      "stars": 1051,
+      "stars": 1054,
       "added": "2026-09-17",
       "created": "2026-09-16",
       "pushed": "2026-10-20"
@@ -831,7 +831,7 @@
       "stars": 12,
       "added": "2026-09-17",
       "created": "2026-09-16",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "neo4jev",
@@ -840,7 +840,7 @@
       "description": "Typesafe.ai System One Model Jev navigating a Neo4j graph by using a classifier over neighbouring relationships",
       "category": "integrations",
       "language": "Jupyter Notebook",
-      "stars": 197,
+      "stars": 198,
       "added": "2026-09-17",
       "created": "2026-09-16",
       "post": "https://x.com/0xLogicrw/status/2100478725393686556",
@@ -1253,7 +1253,7 @@
       "description": "Open replica of TypeSafe's Jev: typed calibrated decisions in one forward pass, on Gemma 4 E2B / Gemma 3 270M (Modal)",
       "category": "research",
       "language": "Python",
-      "stars": 40,
+      "stars": 41,
       "added": "2026-09-17",
       "created": "2026-09-17",
       "pushed": "2026-09-17"
@@ -1583,7 +1583,7 @@
       "stars": 1,
       "added": "2026-09-17",
       "created": "2026-09-16",
-      "pushed": "2026-12-23"
+      "pushed": "2026-12-30"
     },
     {
       "name": "casse-brique-typesafe",
@@ -1665,7 +1665,7 @@
       "description": "Connect JEV to MCP clients and compare its judgments against general-purpose LLMs using shared datasets and measurable accuracy.",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 8,
+      "stars": 9,
       "added": "2026-09-17",
       "created": "2026-09-17",
       "pushed": "2026-09-21"
@@ -1677,7 +1677,7 @@
       "description": "Prompt-injection and dangerous-action guard for coding agents (Claude Code, Codex, pi, ACP), powered by Jev",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 163,
+      "stars": 162,
       "added": "2026-09-17",
       "created": "2026-09-17",
       "pushed": "2026-10-02"
@@ -2477,7 +2477,7 @@
       "stars": 13,
       "added": "2026-09-17",
       "created": "2026-09-17",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-browser (MahmoudAdelbghany)",
@@ -2880,7 +2880,8 @@
       "stars": 1,
       "added": "2026-09-17",
       "created": "2026-09-17",
-      "pushed": "2026-09-17"
+      "pushed": "2026-09-17",
+      "gone": true
     },
     {
       "name": "jev-shadcn-lint-eval",
@@ -5043,7 +5044,7 @@
       "description": "A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.",
       "category": "lists",
       "language": "JavaScript",
-      "stars": 235,
+      "stars": 236,
       "added": "2026-09-18",
       "created": "2026-09-18",
       "pushed": "2026-12-25"
@@ -5127,7 +5128,7 @@
       "description": "mini-Jev: what a Jev-style typed-decision interface looks like on a frozen Qwen3-4B — read the option letter's logits instead of generating JSON. Preregistered experiment, results, teaching bench.",
       "category": "research",
       "language": "Python",
-      "stars": 67,
+      "stars": 68,
       "added": "2026-09-18",
       "created": "2026-09-17",
       "pushed": "2026-09-18"
@@ -5163,7 +5164,7 @@
       "description": "Open, Jev-compatible System One decision server on DiffusionGemma",
       "category": "research",
       "language": "Python",
-      "stars": 823,
+      "stars": 824,
       "added": "2026-09-18",
       "created": "2026-09-18",
       "pushed": "2026-12-05"
@@ -5235,10 +5236,10 @@
       "description": "Papers, open reproductions and independent evaluations behind System One models and Jev.",
       "category": "lists",
       "language": "Python",
-      "stars": 453,
+      "stars": 454,
       "added": "2026-09-18",
       "created": "2026-09-17",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "Jev_apps",
@@ -5310,7 +5311,7 @@
       "stars": 9,
       "added": "2026-09-18",
       "created": "2026-09-17",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "live-jev",
@@ -5659,7 +5660,7 @@
       "stars": 4,
       "added": "2026-09-18",
       "created": "2026-09-17",
-      "pushed": "2026-12-23"
+      "pushed": "2026-12-30"
     },
     {
       "name": "tiershift",
@@ -5942,7 +5943,7 @@
       "description": "Claude Code plugin: trim long Bash output with TypeSafe Jev before the model sees it",
       "category": "agents",
       "language": "TypeScript",
-      "stars": 172,
+      "stars": 173,
       "added": "2026-09-19",
       "created": "2026-09-18",
       "pushed": "2026-09-30"
@@ -5957,7 +5958,7 @@
       "stars": 190,
       "added": "2026-09-19",
       "created": "2026-09-18",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev_local",
@@ -6114,7 +6115,7 @@
       "stars": 100,
       "added": "2026-09-19",
       "created": "2026-09-18",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "typesafe-sdk-go (atharvamhaske)",
@@ -6135,7 +6136,7 @@
       "description": "Local Instagram, TikTok, and LinkedIn research where Jev chooses bounded socai browser operations and streams captured evidence into cited reports.",
       "category": "browser",
       "language": "JavaScript",
-      "stars": 256,
+      "stars": 257,
       "added": "2026-09-19",
       "created": "2026-09-18",
       "pushed": "2026-12-22"
@@ -6800,7 +6801,7 @@
       "description": "A curated list of tools built for Jev — TypeSafe AI's System One model for typed decisions.",
       "category": "lists",
       "language": null,
-      "stars": 540,
+      "stars": 543,
       "added": "2026-09-20",
       "created": "2026-09-19",
       "pushed": "2026-12-16"
@@ -6824,7 +6825,7 @@
       "description": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)",
       "category": "browser",
       "language": "Python",
-      "stars": 1413,
+      "stars": 1411,
       "added": "2026-09-20",
       "created": "2026-09-18",
       "pushed": "2026-12-24"
@@ -6851,7 +6852,7 @@
       "stars": 120,
       "added": "2026-09-20",
       "created": "2026-09-18",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "embodied-jev",
@@ -6860,7 +6861,7 @@
       "description": "EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs",
       "category": "games",
       "language": "Python",
-      "stars": 345,
+      "stars": 346,
       "added": "2026-09-20",
       "created": "2026-09-20",
       "pushed": "2026-12-17"
@@ -6981,7 +6982,7 @@
       "description": "A verified, community-maintained catalog of 485 open-source projects built with Jev.",
       "category": "lists",
       "language": "Astro",
-      "stars": 1120,
+      "stars": 1122,
       "added": "2026-09-20",
       "created": "2026-09-19",
       "pushed": "2026-11-12"
@@ -7332,7 +7333,7 @@
       "stars": 22,
       "added": "2026-09-20",
       "created": "2026-09-18",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-router",
@@ -7789,7 +7790,7 @@
       "stars": 3,
       "added": "2026-09-20",
       "created": "2026-09-19",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jevchess",
@@ -7993,7 +7994,7 @@
       "language": "Rust",
       "stars": 188,
       "added": "2026-09-19",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-commit",
@@ -8024,7 +8025,7 @@
       "description": "Browser extension that reads the YouTube caption track and paints a per-segment sponsor probability on the seek bar before the intro ends, with no crowd database.",
       "category": "browser",
       "language": "TypeScript",
-      "stars": 9,
+      "stars": 10,
       "added": "2026-09-19",
       "pushed": "2026-10-09"
     },
@@ -8057,7 +8058,7 @@
       "description": "Play ten browser games from the screen with a 0.8B open model that returns a probability over the game's legal moves in one forward pass, no text generated.",
       "category": "games",
       "language": "JavaScript",
-      "stars": 77,
+      "stars": 78,
       "added": "2026-09-19",
       "pushed": "2026-09-24"
     },
@@ -8124,7 +8125,7 @@
       "language": "Python",
       "stars": 22,
       "added": "2026-09-20",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-A-share-trader",
@@ -8232,7 +8233,7 @@
       "description": "CLI that uses Jev to catch AI slop in UI, copy, and agent instructions before ship (probabilities on semantic taste checks).",
       "category": "agents",
       "language": "TypeScript",
-      "stars": 12,
+      "stars": 13,
       "added": "2026-09-21",
       "pushed": "2026-12-20"
     },
@@ -8375,7 +8376,7 @@
       "description": "A nano replica of Jev: parallel decisions, dynamic candidates, and an end-to-end training pipeline.",
       "category": "research",
       "language": "Python",
-      "stars": 2628,
+      "stars": 2627,
       "added": "2026-09-21",
       "created": "2026-09-17",
       "pushed": "2026-12-18"
@@ -8438,7 +8439,7 @@
       "stars": 74,
       "added": "2026-09-21",
       "created": "2026-09-20",
-      "pushed": "2026-12-24"
+      "pushed": "2026-12-29"
     },
     {
       "name": "RoboJEV",
@@ -8546,7 +8547,7 @@
       "stars": 348,
       "added": "2026-09-21",
       "created": "2026-09-18",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "JevLoop",
@@ -8666,7 +8667,7 @@
       "stars": 15,
       "added": "2026-09-21",
       "created": "2026-09-18",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "spring-ai-typesafe",
@@ -9617,7 +9618,7 @@
       "stars": 0,
       "added": "2026-09-21",
       "created": "2026-09-21",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "Postmark",
@@ -9722,7 +9723,7 @@
       "description": "装在手机上的对话副驾：在微信 / QQ / X / 飞书里读懂对方、给出候选回复、一键填入输入框，发不发由你。非侵入，只读屏幕，不 hook 不改包。",
       "category": "browser",
       "language": "Kotlin",
-      "stars": 8752,
+      "stars": 8754,
       "added": "2026-09-22",
       "created": "2026-09-21",
       "pushed": "2026-11-05"
@@ -9734,7 +9735,7 @@
       "description": "微信消息意图识别悬浮窗（macOS）：看屏 + 本地小模型判断意图和风险，再按话术生成回复候选。纯只读、不注入微信。",
       "category": "browser",
       "language": "Python",
-      "stars": 558,
+      "stars": 557,
       "added": "2026-09-22",
       "created": "2026-09-21",
       "pushed": "2026-10-12"
@@ -9905,7 +9906,7 @@
       "stars": 68,
       "added": "2026-09-22",
       "created": "2026-09-21",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jevgo (devbackend)",
@@ -10373,7 +10374,7 @@
       "stars": 14,
       "added": "2026-09-22",
       "created": "2026-09-18",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jevsume",
@@ -10613,7 +10614,7 @@
       "stars": 13,
       "added": "2026-09-22",
       "created": "2026-09-19",
-      "pushed": "2026-12-27"
+      "pushed": "2026-12-29"
     },
     {
       "name": "typesafe-as-a-judge",
@@ -10886,7 +10887,7 @@
       "description": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating)",
       "category": "research",
       "language": "Python",
-      "stars": 1761,
+      "stars": 1762,
       "added": "2026-09-23",
       "created": "2026-09-21",
       "pushed": "2026-10-21"
@@ -10901,7 +10902,7 @@
       "stars": 82,
       "added": "2026-09-23",
       "created": "2026-09-22",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "awesome-jev (Amal-David)",
@@ -11096,7 +11097,7 @@
       "stars": 173,
       "added": "2026-09-23",
       "created": "2026-09-22",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "JevBystander",
@@ -11168,7 +11169,7 @@
       "stars": 51,
       "added": "2026-09-23",
       "created": "2026-09-23",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "learn-jev-end-to-end",
@@ -11528,7 +11529,7 @@
       "stars": 5,
       "added": "2026-09-23",
       "created": "2026-09-20",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "ElBruno.AI.Jev",
@@ -11924,7 +11925,7 @@
       "stars": 2,
       "added": "2026-09-23",
       "created": "2026-09-18",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-xianhui",
@@ -12005,7 +12006,7 @@
       "description": "JevK5: open-weight alternative to TypeSafe Jev. Typed decisions with probabilities in one forward pass; Apache-2.0 weights and code.",
       "category": "research",
       "language": "Python",
-      "stars": 177,
+      "stars": 178,
       "added": "2026-09-24",
       "created": "2026-09-22",
       "pushed": "2026-09-28"
@@ -12125,7 +12126,7 @@
       "description": "Go SDK and CLI for TypeSafe Jev: typed decisions (yes/no, choice, score) from a model",
       "category": "sdks",
       "language": "Go",
-      "stars": 47,
+      "stars": 48,
       "added": "2026-09-24",
       "created": "2026-09-23",
       "pushed": "2026-11-20"
@@ -12149,7 +12150,7 @@
       "description": "狗头军师 Chat：Mac 微信读屏、关系分析与回复草稿悬浮窗",
       "category": "apps",
       "language": "Python",
-      "stars": 823,
+      "stars": 826,
       "added": "2026-09-24",
       "created": "2026-09-23",
       "pushed": "2026-11-26"
@@ -12197,7 +12198,7 @@
       "description": "Tests, calibration audits and failure-mode studies of Jev (TypeSafe System One): jaggedness, consistency, injection, abstention.",
       "category": "lists",
       "language": null,
-      "stars": 8,
+      "stars": 9,
       "added": "2026-09-24",
       "created": "2026-09-23",
       "pushed": "2026-11-06"
@@ -12727,7 +12728,7 @@
       "description": "Jev Can Trade Stocks — a point-in-time O'Neil momentum backtest where TypeSafe's System One model picks the entries and judges the exits",
       "category": "apps",
       "language": "Python",
-      "stars": 8,
+      "stars": 9,
       "added": "2026-09-24",
       "created": "2026-09-20",
       "pushed": "2026-09-23"
@@ -12911,7 +12912,7 @@
       "stars": 6,
       "added": "2026-09-24",
       "created": "2026-09-23",
-      "pushed": "2026-12-12"
+      "pushed": "2026-12-29"
     },
     {
       "name": "MEDJEV",
@@ -13102,7 +13103,7 @@
       "description": "Open-source CLI that parses a repository into a method-level call graph, then asks Jev to flag likely defects and check project rules written in plain English.",
       "category": "agents",
       "language": "JavaScript",
-      "stars": 308,
+      "stars": 307,
       "added": "2026-09-22",
       "pushed": "2026-12-21"
     },
@@ -13115,7 +13116,7 @@
       "language": "Rust",
       "stars": 15,
       "added": "2026-09-23",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jevr",
@@ -13236,7 +13237,7 @@
       "description": "Native vLLM serving for Jev decision models",
       "category": "apps",
       "language": "Python",
-      "stars": 979,
+      "stars": 987,
       "added": "2026-10-05",
       "created": "2026-09-24",
       "pushed": "2026-12-25"
@@ -13299,7 +13300,7 @@
       "stars": 339,
       "added": "2026-10-05",
       "created": "2026-09-27",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "SelfJev",
@@ -13371,7 +13372,7 @@
       "stars": 22,
       "added": "2026-10-05",
       "created": "2026-09-22",
-      "pushed": "2026-12-23"
+      "pushed": "2026-12-29"
     },
     {
       "name": "WorkflowEvals",
@@ -13551,7 +13552,7 @@
       "stars": 9,
       "added": "2026-10-05",
       "created": "2026-09-22",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-demos (mani-aiml)",
@@ -13608,7 +13609,7 @@
       "description": "Bud Decision studio is an easy to use cross platform desktop application & serving system for Jev like models locally.",
       "category": "demos",
       "language": "HTML",
-      "stars": 84,
+      "stars": 85,
       "added": "2026-10-05",
       "created": "2026-09-30",
       "pushed": "2026-10-09"
@@ -13684,7 +13685,7 @@
       "stars": 9,
       "added": "2026-10-05",
       "created": "2026-09-22",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "pi-jfiles",
@@ -13765,7 +13766,7 @@
       "description": "Open alternative to Jev, Kev and Laya: three 4B decision models (English, Turkish, German) that answer typed questions with calibrated probabilities. Jev API compatible, runs on a CPU in about 3 GB of RAM.",
       "category": "research",
       "language": "Python",
-      "stars": 45,
+      "stars": 46,
       "added": "2026-10-05",
       "created": "2026-10-01",
       "pushed": "2026-12-27"
@@ -13792,7 +13793,7 @@
       "stars": 17,
       "added": "2026-10-05",
       "created": "2026-09-28",
-      "pushed": "2026-12-14"
+      "pushed": "2026-12-30"
     },
     {
       "name": "zero-shot-ie-bench",
@@ -13800,7 +13801,7 @@
       "site": "https://zsib.umstek.com",
       "description": "60 zero-shot information-extraction & classification systems (57 benchmarked) across 32 families — extractor encoders, zero-shot classifiers, cross-encoder rerankers, typed-decision engines — local, Ollaya-served & hosted (OpenRouter, Cloudflare, TypeSafe); measured accuracy/latency/cost benchmarks, 9-language suite, web UI",
       "category": "research",
-      "language": "Python",
+      "language": "TypeScript",
       "stars": 10,
       "added": "2026-10-05",
       "created": "2026-09-20",
@@ -13840,7 +13841,7 @@
       "stars": 7,
       "added": "2026-10-05",
       "created": "2026-09-25",
-      "pushed": "2026-12-22"
+      "pushed": "2026-12-29"
     },
     {
       "name": "opencode-auto-jev",
@@ -13948,7 +13949,7 @@
       "stars": 3,
       "added": "2026-10-05",
       "created": "2026-09-24",
-      "pushed": "2026-12-16"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-skills (laguagu)",
@@ -14225,7 +14226,7 @@
       "stars": 4,
       "added": "2026-10-05",
       "created": "2026-09-21",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-swap",
@@ -14514,7 +14515,7 @@
       "stars": 2,
       "added": "2026-10-05",
       "created": "2026-09-22",
-      "pushed": "2026-12-22"
+      "pushed": "2026-12-29"
     },
     {
       "name": "OpenJevSwift",
@@ -14706,7 +14707,7 @@
       "stars": 5,
       "added": "2026-10-05",
       "created": "2026-09-25",
-      "pushed": "2026-12-27"
+      "pushed": "2026-12-30"
     },
     {
       "name": "Codex-Jev",
@@ -14742,7 +14743,7 @@
       "stars": 32,
       "added": "2026-10-05",
       "created": "2026-09-22",
-      "pushed": "2026-12-20"
+      "pushed": "2026-12-29"
     },
     {
       "name": "coding-router-jev",
@@ -14839,7 +14840,7 @@
       "stars": 9,
       "added": "2026-10-05",
       "created": "2026-10-01",
-      "pushed": "2026-12-27"
+      "pushed": "2026-12-29"
     },
     {
       "name": "pi-jev-eye",
@@ -15372,7 +15373,7 @@
       "language": "TypeScript",
       "stars": 126,
       "added": "2026-10-05",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "mobile-jev-ultrafast",
@@ -15666,7 +15667,7 @@
       "stars": 429,
       "added": "2026-10-06",
       "created": "2026-10-02",
-      "pushed": "2026-12-23"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-mobile (xinwang-nwpu)",
@@ -15714,7 +15715,7 @@
       "stars": 100,
       "added": "2026-10-06",
       "created": "2026-09-22",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-quant",
@@ -15868,7 +15869,7 @@
       "description": "Typed-decision models (noul / choice / score) trained by a self-improving loop of AI agents — checkpoints, the code that produced them, and every version that failed.",
       "category": "research",
       "language": "HTML",
-      "stars": 154,
+      "stars": 155,
       "added": "2026-10-07",
       "created": "2026-09-22",
       "pushed": "2026-12-11"
@@ -15943,7 +15944,7 @@
       "stars": 12,
       "added": "2026-10-07",
       "created": "2026-09-27",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "awesome-jev-survey",
@@ -16087,7 +16088,7 @@
       "stars": 2,
       "added": "2026-10-07",
       "created": "2026-10-05",
-      "pushed": "2026-11-12"
+      "pushed": "2026-12-29"
     },
     {
       "name": "Vision-Jev",
@@ -16376,7 +16377,7 @@
       "stars": 4,
       "added": "2026-10-08",
       "created": "2026-09-27",
-      "pushed": "2026-12-02"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-lint (vayungodara)",
@@ -16545,7 +16546,7 @@
       "stars": 7,
       "added": "2026-10-09",
       "created": "2026-10-02",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "omarchy-laser",
@@ -17108,7 +17109,7 @@
       "description": "Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context.",
       "category": "agents",
       "language": "TypeScript",
-      "stars": 3400,
+      "stars": 3403,
       "added": "2026-10-12",
       "created": "2026-09-26",
       "pushed": "2026-12-24"
@@ -17183,7 +17184,7 @@
       "stars": 6,
       "added": "2026-10-12",
       "created": "2026-10-02",
-      "pushed": "2026-12-18"
+      "pushed": "2026-12-30"
     },
     {
       "name": "GraphPaper",
@@ -17399,7 +17400,7 @@
       "stars": 14,
       "added": "2026-10-13",
       "created": "2026-09-28",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-phone",
@@ -17556,7 +17557,7 @@
       "stars": 6,
       "added": "2026-10-13",
       "created": "2026-10-08",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-sec.github.io",
@@ -17613,7 +17614,7 @@
       "description": "VideoJev: System One Model for Video Understanding and Interaction",
       "category": "apps",
       "language": "Python",
-      "stars": 339,
+      "stars": 340,
       "added": "2026-10-14",
       "created": "2026-10-08",
       "pushed": "2026-10-18"
@@ -17746,7 +17747,7 @@
       "description": "Train JEV-style System 1 decision models on Qwen3.5 and Qwen3.8-27B: 24-slot decision head, KL distillation, calibration and serving. 在 Qwen 上训练 JEV 风格的 System 1 决策模型。",
       "category": "research",
       "language": "Python",
-      "stars": 27,
+      "stars": 28,
       "added": "2026-10-14",
       "created": "2026-10-14",
       "pushed": "2026-10-23"
@@ -18157,7 +18158,7 @@
       "stars": 3,
       "added": "2026-10-16",
       "created": "2026-09-24",
-      "pushed": "2026-12-24"
+      "pushed": "2026-12-29"
     },
     {
       "name": "Jev-for-MoR-and-MoE",
@@ -18342,7 +18343,7 @@
       "stars": 19,
       "added": "2026-10-17",
       "created": "2026-09-28",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "JevDeepResearch",
@@ -18691,7 +18692,7 @@
       "stars": 4,
       "added": "2026-10-19",
       "created": "2026-10-15",
-      "pushed": "2026-12-26"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jevgrep (nassim-arifette)",
@@ -18775,7 +18776,7 @@
       "stars": 4,
       "added": "2026-10-20",
       "created": "2026-09-27",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-browser-agent",
@@ -18808,7 +18809,7 @@
       "description": "Jev Desktop lets AI agents use Windows applications through MCP or the command line. Hand off a task and let Jev observe windows, choose controls, type supplied text, and navigate locally. Your agent gets the result or a request for help instead of handling every click.",
       "category": "agents",
       "language": "Python",
-      "stars": 13,
+      "stars": 14,
       "added": "2026-10-21",
       "created": "2026-09-21",
       "pushed": "2026-12-09"
@@ -19184,7 +19185,7 @@
       "stars": 3,
       "added": "2026-10-23",
       "created": "2026-09-22",
-      "pushed": "2026-12-27"
+      "pushed": "2026-12-29"
     },
     {
       "name": "legends-jev",
@@ -19352,7 +19353,7 @@
       "stars": 1,
       "added": "2026-10-24",
       "created": "2026-09-24",
-      "pushed": "2026-12-26"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-proxy-pool",
@@ -19424,7 +19425,7 @@
       "stars": 2,
       "added": "2026-10-25",
       "created": "2026-10-24",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jevgraph",
@@ -20158,7 +20159,7 @@
       "description": "Decision-first, OpenAI-compatible AI router powered by Jev typed decisions. Routes every request to the right LLM, agent or tool with explainable traces, fallbacks, guardrails and cost savings.",
       "category": "agents",
       "language": "Python",
-      "stars": 8,
+      "stars": 9,
       "added": "2026-11-04",
       "created": "2026-11-01",
       "pushed": "2026-11-04"
@@ -20209,7 +20210,7 @@
       "stars": 1,
       "added": "2026-11-05",
       "created": "2026-09-23",
-      "pushed": "2026-12-21"
+      "pushed": "2026-12-30"
     },
     {
       "name": "Jev-Style-0.8B-Decision-v3-GGUF",
@@ -20266,7 +20267,7 @@
       "description": "Jev-driven multi-model triage and Triad orchestration plugin for Herdr and AI-Harness",
       "category": "agents",
       "language": "TypeScript",
-      "stars": 286,
+      "stars": 285,
       "added": "2026-11-06",
       "created": "2026-09-18",
       "pushed": "2026-12-28"
@@ -20293,7 +20294,7 @@
       "stars": 2,
       "added": "2026-11-06",
       "created": "2026-09-14",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "using-typesafe-and-pinecone",
@@ -20542,7 +20543,7 @@
       "description": "System-One-controlled full-duplex voice interaction: turn-taking as plain-language decisions judged by Jev.",
       "category": "agents",
       "language": "Python",
-      "stars": 268,
+      "stars": 269,
       "added": "2026-11-12",
       "created": "2026-11-10",
       "pushed": "2026-12-16"
@@ -20905,10 +20906,10 @@
       "description": "Jev-Like Models and Decision Systems: A Survey",
       "category": "demos",
       "language": null,
-      "stars": 348,
+      "stars": 374,
       "added": "2026-11-18",
       "created": "2026-10-27",
-      "pushed": "2026-12-07"
+      "pushed": "2026-12-29"
     },
     {
       "name": "codex-sift",
@@ -20992,7 +20993,7 @@
       "stars": 1,
       "added": "2026-11-19",
       "created": "2026-10-30",
-      "pushed": "2026-12-22"
+      "pushed": "2026-12-30"
     },
     {
       "name": "Jeveration",
@@ -21001,7 +21002,7 @@
       "description": "[arXiv] Jeveration: System One Models Now Generate. https://arxiv.org/abs/2611.24738",
       "category": "demos",
       "language": "Python",
-      "stars": 378,
+      "stars": 381,
       "added": "2026-11-20",
       "created": "2026-11-18",
       "pushed": "2026-11-23"
@@ -21085,7 +21086,7 @@
       "description": "Talk to your agent mid-task: every request is a git branch, an ontology decides what to redo and how to merge. OpenAI, Anthropic, Gemini, xAI, Meta, OpenRouter + Typesafe Jev, OpenAI, Gemini, Cloudflare decision models.",
       "category": "agents",
       "language": "Python",
-      "stars": 41,
+      "stars": 42,
       "added": "2026-11-22",
       "created": "2026-11-21",
       "pushed": "2026-12-29"
@@ -21220,7 +21221,7 @@
       "stars": 2,
       "added": "2026-11-25",
       "created": "2026-10-13",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-30"
     },
     {
       "name": "don-bot",
@@ -21326,7 +21327,7 @@
       "description": "Lev-3B: an open 3B-parameter System One decision model for log analysis. One pass turns log evidence into structured decisions with probabilities. Open weights, training recipe, and code.",
       "category": "research",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "added": "2026-11-28",
       "created": "2026-10-30",
       "pushed": "2026-11-28"
@@ -21374,7 +21375,7 @@
       "description": "Trend Radar fork + Jev/Treg skills for ecom research and ads intel",
       "category": "research",
       "language": "TypeScript",
-      "stars": 4,
+      "stars": 5,
       "added": "2026-11-29",
       "created": "2026-11-11",
       "pushed": "2026-11-25"
@@ -21410,7 +21411,7 @@
       "description": "Mercury Agent — a self-hosted, dependency-free agentic AI platform in TypeScript, built as a superior open-source alternative to closed agents like OpenClaw and Hermes. CLI + Web UI, 19 chat gateways, multi-agent workflows, persistent memory & hybrid-RAG knowledge, 85 tools, MCP client & server, and a typed Jev decision engine. Bring your own LLM.",
       "category": "agents",
       "language": "TypeScript",
-      "stars": 2,
+      "stars": 3,
       "added": "2026-11-30",
       "created": "2026-11-13",
       "pushed": "2026-12-29"
@@ -21449,7 +21450,7 @@
       "stars": 1,
       "added": "2026-11-30",
       "created": "2026-10-10",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "actual-jev",
@@ -21470,7 +21471,7 @@
       "description": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditioned forward pass, without autoregressive answer generation or free-text answer parsing.",
       "category": "research",
       "language": "Python",
-      "stars": 378,
+      "stars": 390,
       "added": "2026-12-01",
       "created": "2026-11-29",
       "pushed": "2026-12-29"
@@ -21581,7 +21582,7 @@
       "stars": 1,
       "added": "2026-12-03",
       "created": "2026-11-28",
-      "pushed": "2026-12-24"
+      "pushed": "2026-12-30"
     },
     {
       "name": "Keel_Skill",
@@ -21843,10 +21844,10 @@
       "description": "Semantic circuit breaking for Spring WebFlux. Detect silent HTTP 200 failures with pluggable decision providers.",
       "category": "apps",
       "language": "Java",
-      "stars": 13,
+      "stars": 14,
       "added": "2026-12-09",
       "created": "2026-09-17",
-      "pushed": "2026-12-28"
+      "pushed": "2026-12-29"
     },
     {
       "name": "jev-web",
@@ -21867,7 +21868,7 @@
       "description": "OpenJev: An Opencode plugin that replaces text-generation decisions with Jev (TypeSafe System One).",
       "category": "research",
       "language": "JavaScript",
-      "stars": 14,
+      "stars": 15,
       "added": "2026-12-10",
       "created": "2026-09-24",
       "pushed": "2026-12-19"
@@ -21954,7 +21955,7 @@
       "stars": 0,
       "added": "2026-12-12",
       "created": "2026-12-02",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jobs-fairy",
@@ -21978,7 +21979,7 @@
       "stars": 2,
       "added": "2026-12-13",
       "created": "2026-09-20",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-broker",
@@ -22059,7 +22060,7 @@
       "description": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
       "category": "games",
       "language": "Python",
-      "stars": 111,
+      "stars": 118,
       "added": "2026-12-17",
       "created": "2026-12-02",
       "pushed": "2026-12-15"
@@ -22098,7 +22099,7 @@
       "stars": 1,
       "added": "2026-12-17",
       "created": "2026-11-17",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-29"
     },
     {
       "name": "JEV-27B-Desktop (JEV-27B)",
@@ -22182,7 +22183,7 @@
       "stars": 1,
       "added": "2026-12-18",
       "created": "2026-10-10",
-      "pushed": "2026-12-17"
+      "pushed": "2026-12-29"
     },
     {
       "name": "autotrust-jev35b-mlx",
@@ -22206,7 +22207,7 @@
       "stars": 1,
       "added": "2026-12-18",
       "created": "2026-12-17",
-      "pushed": "2026-12-27"
+      "pushed": "2026-12-29"
     },
     {
       "name": "mbc2",
@@ -22323,7 +22324,7 @@
       "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
       "category": "research",
       "language": "Python",
-      "stars": 1146,
+      "stars": 1147,
       "added": "2026-12-24",
       "created": "2026-09-22",
       "pushed": "2026-12-24"
@@ -22335,7 +22336,7 @@
       "description": "Benchmarking AI decision-making across seven core cybersecurity domains and beyond, with interactive text and vision leaderboards, model comparisons, and offline scoring tools.",
       "category": "research",
       "language": "JavaScript",
-      "stars": 27,
+      "stars": 30,
       "added": "2026-12-26",
       "created": "2026-12-24",
       "pushed": "2026-12-29"
@@ -22350,7 +22351,8 @@
       "stars": 6,
       "added": "2026-12-26",
       "created": "2026-09-19",
-      "pushed": "2026-12-23"
+      "pushed": "2026-12-23",
+      "gone": true
     },
     {
       "name": "open-medical-jev",
@@ -22374,7 +22376,7 @@
       "stars": 4,
       "added": "2026-12-26",
       "created": "2026-09-21",
-      "pushed": "2026-12-25"
+      "pushed": "2026-12-30"
     },
     {
       "name": "jev-eval",
@@ -22431,7 +22433,7 @@
       "description": "Screen tool output and subagent replies in Codex CLI and Claude Code with TypeSafe Jev.",
       "category": "agents",
       "language": "Go",
-      "stars": 39,
+      "stars": 42,
       "added": "2026-12-27",
       "created": "2026-12-27",
       "pushed": "2026-12-27"
@@ -22482,7 +22484,7 @@
       "stars": 2,
       "added": "2026-12-29",
       "created": "2026-09-17",
-      "pushed": "2026-12-29"
+      "pushed": "2026-12-30"
     }
   ]
 }
